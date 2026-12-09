@@ -642,6 +642,8 @@ GUI_DLG_FILTER_HEAD=NumeRe: Spaltenfilter
 GUI_DLG_FILTER_CONDITION=Filterbedingung
 GUI_DLG_CLOSE_DEBUGGING=Der Debugger hat derzeit die Kontrolle.%%LINEBREAK%%Soll der Prozess gestoppt und NumeRe geschlossen werden?
 GUI_DLG_CLOSE_DEBUGGING_TITLE=NumeRe: Debugger aktiv
+GUI_DLG_PREVIEW=Fehler beim Laden
+GUI_DLG_PREVIEW_ERROR=Die gewünschte Datei kann nicht geladen werden.
 # Tips & Tricks dialog
 GUI_TIPOTD_HEAD=NumeRe: Tipps und Tricks
 GUI_TIPOTD_DYK=NumeRe-Lifehack Nr.
@@ -688,6 +690,7 @@ GUI_OPTIONS_USEMASKASDEFAULT=Schleifen verwenden "-mask" standardmäßig
 GUI_OPTIONS_DEFCTRL=Funktionsdefinitionsverwaltung%%LINEBREAK%%(automatisches Laden und Speichern selbstdefinierter Funktionen)
 GUI_OPTIONS_COMPACTTABLES=Kompakte Tabellendarstellung
 GUI_OPTIONS_SHOWGRIDLINES=Gitternetzlinien anzeigen
+GUI_OPTIONS_USEHEADSASLABELS=Spaltenüberschriften anstatt Spaltennummern anzeigen
 GUI_OPTIONS_AUTOGROUPCOLS=Spalten mit gleichen Überschriften automatisch gruppieren
 GUI_OPTIONS_SHOWQMARKS=Umschließe Zeichenketten mit Anführungszeichen
 GUI_OPTIONS_EMPTYCOLS=Laden leerer Spalten

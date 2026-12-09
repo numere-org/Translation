@@ -642,6 +642,8 @@ GUI_DLG_FILTER_HEAD=NumeRe: Column filter
 GUI_DLG_FILTER_CONDITION=Filter condition
 GUI_DLG_CLOSE_DEBUGGING=The debugger currently is in control.%%LINEBREAK%%Do you want to stop the process and close NumeRe?
 GUI_DLG_CLOSE_DEBUGGING_TITLE=NumeRe: Debugger running
+GUI_DLG_PREVIEW=Error during loading
+GUI_DLG_PREVIEW_ERROR=Cannot load the desired file.
 # Tips & Tricks dialog
 GUI_TIPOTD_HEAD=NumeRe: Tips and Tricks
 GUI_TIPOTD_DYK=NumeRe lifehack No.
@@ -688,6 +690,7 @@ GUI_OPTIONS_USEMASKASDEFAULT=Loops use "-mask" as default
 GUI_OPTIONS_DEFCTRL=Definition control%%LINEBREAK%%(automatic loading and saving of custom defined functions)
 GUI_OPTIONS_COMPACTTABLES=Compact table view
 GUI_OPTIONS_SHOWGRIDLINES=Show grid lines
+GUI_OPTIONS_USEHEADSASLABELS=Show column headings instead of column numbers
 GUI_OPTIONS_AUTOGROUPCOLS=Automatically group columns with equal column headings
 GUI_OPTIONS_SHOWQMARKS=Enclose strings in quotation marks
 GUI_OPTIONS_EMPTYCOLS=Loading of empty cols
