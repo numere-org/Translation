@@ -94,7 +94,7 @@
 			endfor
 		</codeblock>
 		Diese Variante unterscheidet sich von der indexbezogenen Schleife dadurch, dass der Iterator kein Index sondern eine Kopie des tatsächlichen Wertes des derzeit iterierten Bereichs ist (also z.B. der <expr>n</expr>-te Wert in einem Cluster). Aufgrund dieser Tatsache kann in einem Schleifendurchlauf sich nicht auf vorherige oder folgende Durchläufe bezogen werden; jeder Durchlauf ist isoliert zu betrachten. Der Wert des Iterators kann trotzdem modifiziert werden, jedoch spiegelt sich dies nicht automatisch im iterierten Bereich wieder, da es sich eben um eine Kopie handelt.
-		Es ist auch möglich, mehrere Iteratoren für einen Bereich anzugeben. Dabei werden die Werte des Bereichs auf diese Iteratoren verteilt und die Zahl der Gesamtiterationen dementsprechend verringert. Im Zusammenhang mit Schlüssel-Wert-Listen können zwei Iteratoren verwendet werden, um den Schlüssel auf den ersten und den Wert auf den zweiten Iterator zu verteilen:<codeblock>for ({KEY, VALUE} -&gt; KEY_VALUE_LIST)</codeblock>
+		Es ist auch möglich, mehrere Iteratoren für einen Bereich anzugeben. Dabei werden die Werte des Bereichs auf diese Iteratoren verteilt und die Zahl der Gesamtiterationen dementsprechend verringert. Im Zusammenhang mit Schlüssel-Wert-Listen können zwei Iteratoren verwendet werden, um den Schlüssel auf den ersten und den Wert auf den zweiten Iterator zu verteilen:<codeblock>for ([KEY, VALUE] -&gt; KEY_VALUE_LIST)</codeblock>
 		<example desc="Bereichsbezogene <code>for</code>-Schleife, die jede Datei in einem der Standardpfade auflistet:" type="verbatim">
 			|&lt;- for (sFile -&gt; getfilelist("&LOADPATH&"))
 			|FOR&gt; print sFile

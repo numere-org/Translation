@@ -28,6 +28,8 @@
 		<keyword>stack</keyword>
 		<keyword>file</keyword>
 		<keyword>timer</keyword>
+		<keyword>oset</keyword>
+		<keyword>uset</keyword>
 		<keyword>class</keyword>
 	</keywords>
 	<contents>
@@ -52,6 +54,10 @@
 			oStack = stack({vals})\n
 			oQueue = queue()
 			oQueue = queue({vals})\n
+			oSet = oset()
+			oSet = oset({vals})
+			oSet = uset()
+			oSet = uset({vals})\n
 			oTimer = timer()
 			oTimer = timer(sName)
 		</syntax>
@@ -110,6 +116,9 @@
 		<h>Queue objects</h>
 		A queue is a first-in, first-out (<em>FIFO</em>) memory. This means that the element that was created first in the queue (<code>queue.push(val)</code>) must also be removed from it first (<code>queue.pop</code>). Queues implement queues of objects, whereby the implementation of <code>object.queue</code> is based on a <code>std::deque</code> (double-ended queue) and thus elements can also be placed at the beginning of the queue (<code>queue.pushfront(val)</code>) and removed from the end (<code>queue.popback</code>).
 		The function <code>queue({vals}={})</code> can be used to create an instance of type <code>object.queue</code> with the values from <code>vals</code>. If <code>vals</code> is empty, an empty queue is created; otherwise, the queue is filled with the values, maintaining the order, i.e., the first element in <code>vals</code> is also the first element in the queue (<code>queue.front</code>).
+		<h>Ordered and unordered sets</h>
+		Sets are containers holding arbitrary elements, but each element appears only once. There are two types: the unordered set <code>object.uset</code> (constructed using <code>uset()</code>) and the ordered set <code>object.oset</code> (constructed using <code>oset()</code>). Unordered sets accept all elements, whereas ordered sets require the operator <code>&lt;</code> between the elements. Consequently, ordered sets can only contain elements that have a strict order. Elements in unordered sets are also not necessarily in a fixed order, although this may appear to be the case when the first elements are inserted.
+		Sets support a weak order in the sense of set algebra; that is, the operator <code>&lt;=</code> checks, for example, whether one set is a subset of another. The weak order arises from the fact that, whilst two sets may be subsets of a third, this does not necessarily imply that a relation exists between the first two.
 		<h>Timer objects</h>
 		A timer is created with a name using the function <code>timer("NAME")</code> and can be used to measure durations very accurately, much like a stopwatch. A timer starts automatically upon creation. It can be stopped (<code>timer.stop</code>) and restarted (<code>timer.start</code>). Whilst the timer is running (<code>timer.running</code>), the elapsed time can also be read without stopping the timer (<code>timer.elapsed</code>); converting it to a string via <code>#timer</code> will format the duration alongside its name: <code>"[NAME] 0:00:42.123456"</code>
 		<em>See also:</em> <a href="nhlp://variable?frame=self">help variable</a>, <a href="nhlp://table?frame=self">help table</a>, <a href="nhlp://cluster?frame=self">help cluster</a>, <a href="nhlp://procedure?frame=self">help procedure</a> and <a href="nhlp://proccmd?frame=self">help proccmd</a>

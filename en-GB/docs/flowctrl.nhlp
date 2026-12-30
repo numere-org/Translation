@@ -94,7 +94,7 @@
 			endfor 
 		</codeblock>
 		This variant differs from the index-based loop in that the iterator is not an index but a copy of the actual value of the currently iterated range (i.e., the <expr>n</expr>-th value in a cluster, for example). Because of this fact, a loop pass cannot refer to previous or subsequent passes; each pass must be considered in isolation. The value of the iterator can still be modified, but this is not automatically reflected in the iterated area, because it is just a copy.
-		It is also possible to specify multiple iterators for a range. In this case, the values of the range are distributed among these iterators and the number of total iterations is reduced accordingly. In the context of key-value lists, two iterators can be used to distribute the key to the first iterator and the value to the second iterator:<codeblock>for ({KEY, VALUE} -&gt; KEY_VALUE_LIST)</codeblock>
+		It is also possible to specify multiple iterators for a range. In this case, the values of the range are distributed among these iterators and the number of total iterations is reduced accordingly. In the context of key-value lists, two iterators can be used to distribute the key to the first iterator and the value to the second iterator:<codeblock>for ([KEY, VALUE] -&gt; KEY_VALUE_LIST)</codeblock>
 		<example desc="Range based <code>for</code> loop listing all files in one of the default paths:" type="verbatim">
 			|&lt;- for (sFile -&gt; getfilelist("&LOADPATH&"))
 			|FOR&gt; print sFile
